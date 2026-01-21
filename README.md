@@ -11,7 +11,7 @@ Aplicação front-end inspirada no Spotify, desenvolvida com **React** e **Tailw
 
 Desenvolvido com foco em **arquitetura escalável**, **boas práticas** e **experiência do usuário profissional**.
 
-🔗 **[Demo ao vivo](https://seu-projeto.vercel.app)** _(adicione o link após deploy)_
+🔗 **[Demo ao vivo](https://clone-spotify-ruby-sigma.vercel.app/)** _(adicione o link após deploy)_
 
 ---
 
